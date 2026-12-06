@@ -2,26 +2,26 @@
 
 # Toronto & GTA emergency plumbers and electricians: open data
 
-Open dataset of **7,011 residential emergency plumbers and electricians in Toronto and the Greater Toronto Area**, published by [Hailtrades](https://hailtrades.com). Hours, 24/7 and emergency availability, licence numbers, free-quote flags, and (where a provider publishes them) dollar call-out and hourly fees.
+Open dataset of **7,723 residential emergency plumbers and electricians in Toronto and the Greater Toronto Area**, published by [Hailtrades](https://hailtrades.com). Hours, 24/7 and emergency availability, licence numbers, free-quote flags, and (where a provider publishes them) dollar call-out and hourly fees.
 
 - **Licence:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it for anything, including commercially, as long as you credit Hailtrades and link to <https://hailtrades.com>.
 - **Cite as:** `Hailtrades (hailtrades.com). Toronto/GTA emergency trades directory. https://hailtrades.com/data. CC BY 4.0.`
 - **Live source of truth:** <https://hailtrades.com/data>
 - **Query it with an AI agent:** public MCP server at `https://hailtrades.com/mcp` (Streamable HTTP, no login). Tools: `search_providers`, `get_provider`, `report_contact`. Docs: <https://hailtrades.com/for-agents>, OpenAPI: <https://hailtrades.com/openapi.json>, <https://hailtrades.com/llms.txt>
-- **Snapshot in this repo:** generated 2026-11-26. Counts below are for this snapshot.
+- **Snapshot in this repo:** generated 2026-12-06 (data checked 2026-11-26 to 2026-12-05). Counts below are for this snapshot.
 
 ## Files
 
 | File | Rows | What it is |
 |---|---|---|
-| `data/providers.csv` | 7,011 | One row per provider, flattened. Multi-value fields use `;` as separator. |
-| `data/providers.json` | 7,011 | Full records: per-day hours, per-field sources, licences, service areas, contact channels, coordinates. |
-| `data/fees.csv` | 929 | One row per observed fee, with source URL and date. |
+| `data/providers.csv` | 7,723 | One row per provider, flattened. Multi-value fields use `;` as separator. |
+| `data/providers.json` | 7,723 | Full records: per-day hours, per-field sources, licences, service areas, contact channels, coordinates. |
+| `data/fees.csv` | 1,010 | One row per observed fee, with source URL and date. |
 | `datapackage.json` | | Frictionless Data descriptor. |
 | `CITATION.cff`, `.zenodo.json` | | Citation and Zenodo metadata. |
 | `distribution/` | | Dataset cards for Hugging Face, Kaggle, data.world. |
 
-Trade split: 4,881 electricians, 2,092 plumbers, 38 both. Providers with a licence number: 3,486. Flagged 24/7: 1,750. Free-quote flag: 794 rows in `providers.csv` (see Caveats). Dollar call-out fee: 25 providers in the CSV (more in `fees.csv`). All figures are as published by the providers or their sources, not independently confirmed.
+Trade split: 5,089 electricians, 2,597 plumbers, 37 both. Providers with a licence number: 3,472. Flagged 24/7: 1,893. Free-quote flag: 877 rows in `providers.csv` (see Caveats). Dollar call-out fee: 43 providers in the CSV (more in `fees.csv`). All figures are as published by the providers or their sources, not independently confirmed.
 
 ## Data dictionary: `providers.csv`
 
@@ -65,7 +65,7 @@ Empty means **unknown**, not "no".
 
 ## Update cadence
 
-Refreshed quarterly, with a new snapshot tagged on GitHub. The live files at <https://hailtrades.com/data> may be newer.
+Snapshots are refreshed from the live files and tagged on GitHub; first release 2026-11-26, current 2026-12-06. The live files at <https://hailtrades.com/data> may be newer.
 
 ## Corrections and removal
 
